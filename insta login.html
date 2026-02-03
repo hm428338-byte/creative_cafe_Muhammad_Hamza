@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Insta Login</title>
+
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #fff;
+  width: 100%;
+  max-width: 360px;
+  padding: 40px 32px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 32px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #aaa;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #833ab4, #fd1d1d);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+  font-size: 13px;
+  color: #999;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider span {
+  margin: 0 12px;
+}
+
+.fb-login {
+  color: #385185;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  margin-top: 6px;
+}
+
+.forgot {
+  font-size: 12px;
+  color: #00376b;
+  margin-top: 16px;
+  cursor: pointer;
+}
+
+.signup {
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.signup span {
+  color: #0095f6;
+  font-weight: 500;
+  cursor: pointer;
+}
+.fb-login {
+  color: #385185;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.fb-login svg {
+  width: 16px;
+  height: 16px;
+  fill: #385185;
+}
+.divider {
+  margin: 22px 0 18px;
+}
+
+.forgot {
+  margin-top: 14px;
+}
+
+</style>
+</head>
+
+<body>
+  <div class="login-card">
+    <div class="logo">Instagram</div>
+
+    <input type="text" placeholder="Phone number, username, or email" />
+    <input type="password" placeholder="Password" />
+
+    <button>Log In</button>
+
+    <div class="divider">
+      <span>OR</span>
+    </div>
+
+    <div class="fb-login">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.795.143v3.24h-1.918c-1.504 0-1.796.715-1.796 1.763v2.31h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+  </svg>
+  Log in with Facebook
+</div>
+
+    <div class="forgot">Forgot password?</div>
+
+    <div class="signup">
+      Don’t have an account? <span>Sign up</span>
+    </div>
+  </div>
+</body>
+</html>
